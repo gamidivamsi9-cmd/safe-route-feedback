@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+data/records.json
+exports/
+.venv/
+
+# Runtime database and logs
+data/records.db
+data/records.db-shm
+data/records.db-wal
+logs/
